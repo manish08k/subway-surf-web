@@ -1,36 +1,292 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚇 Subway Surf Web
 
-## Getting Started
+A modern 3D endless runner game inspired by Subway Surfers, built using Next.js, React Three Fiber, Three.js, TypeScript, and Zustand.
 
-First, run the development server:
+This project recreates the fast-paced endless runner experience directly in the browser with smooth gameplay, dynamic environments, mobile support, particle effects, procedural generation, and optimized rendering.
+
+---
+
+# 🌟 Features
+
+## 🎮 Gameplay
+- Endless runner mechanics
+- Smooth lane switching
+- Jump and slide controls
+- Increasing game difficulty over time
+- Real-time score tracking
+- Distance tracking system
+- Game over and restart system
+
+---
+
+## 🌍 World & Environment
+- Infinite procedural track generation
+- Dynamic environment rendering
+- Reusable world chunks
+- Camera rig movement system
+- Optimized world loading
+
+---
+
+## 🪙 Coins & Rewards
+- Coin collection system
+- Score multipliers
+- Milestone notifications
+- Reward progression mechanics
+
+---
+
+## ⚡ Power-Ups
+- Speed boosts
+- Temporary abilities
+- Power-up duration system
+- Power-up UI indicators
+
+---
+
+## 🚧 Obstacles
+- Dynamic obstacle spawning
+- Collision detection system
+- Randomized obstacle patterns
+- Difficulty scaling obstacle placement
+
+---
+
+## ✨ Visual Effects
+- Particle systems
+- Post-processing effects
+- Smooth animations
+- Modern UI overlays
+- Responsive HUD
+
+---
+
+## 📱 Mobile Support
+- Touch/swipe controls
+- Responsive design
+- Mobile gameplay optimization
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+- Next.js 16
+- React
+- TypeScript
+
+## 3D & Rendering
+- Three.js
+- React Three Fiber
+
+## State Management
+- Zustand
+
+## Styling
+- Tailwind CSS
+
+---
+
+# 📂 Project Structure
+
+```bash
+app/                     # Next.js App Router
+components/
+   game/                 # Core gameplay components
+   ui/                   # UI screens and overlays
+hooks/                   # Custom React hooks
+lib/                     # Game utilities and logic
+public/                  # Static assets
+store/                   # Zustand global state
+```
+
+---
+
+# 📦 Main Components
+
+## 🎮 Game Components
+- GameCanvas.tsx
+- GameLoop.tsx
+- PlayerCharacter.tsx
+- CameraRig.tsx
+- Environment.tsx
+- WorldManager.tsx
+- TrackChunk.tsx
+
+## 🚧 Gameplay Systems
+- CoinManager.tsx
+- ObstacleManager.tsx
+- PowerUpManager.tsx
+- ParticleSystem.tsx
+
+## 🖥 UI Components
+- MainMenu.tsx
+- HUD.tsx
+- PauseMenu.tsx
+- GameOverScreen.tsx
+- PowerUpBar.tsx
+- MobileControls.tsx
+- MilestoneToast.tsx
+
+---
+
+# 🧠 Internal Systems
+
+## ⚙️ Custom Hooks
+- useGameState
+- usePlayerInput
+- useCollision
+- useObjectPool
+
+## 📚 Utility Systems
+- Audio synthesizer
+- Chunk templates
+- Obstacle pattern generator
+- Game constants
+- Shared types
+- Helper utilities
+
+---
+
+# 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/manish08k/subway-surf-web.git
+```
+
+Move into the project:
+
+```bash
+cd subway-surf-web
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open in browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# 🎮 Controls
 
-To learn more about Next.js, take a look at the following resources:
+## Desktop
+| Action | Key |
+|--------|-----|
+| Move Left | A / ← |
+| Move Right | D / → |
+| Jump | W / ↑ |
+| Slide | S / ↓ |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Mobile
+- Swipe left → Move left
+- Swipe right → Move right
+- Swipe up → Jump
+- Swipe down → Slide
+
+---
+
+# ⚡ Performance Optimizations
+
+- Object pooling system
+- Chunk recycling
+- Optimized rendering pipeline
+- Efficient collision detection
+- Reusable game assets
+
+---
+
+# 📸 Screenshots
+
+Add gameplay screenshots here.
+
+Example:
+- Main menu
+- Gameplay
+- Power-up system
+- Mobile controls
+
+---
+
+# 🌐 Deployment
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then deploy using:
+- Vercel
+- Netlify
+- Render
+
+---
+
+# 🔮 Future Improvements
+
+## Planned Features
+- Multiplayer mode
+- Online leaderboard
+- Character customization
+- Different maps/themes
+- Shop system
+- Save progress
+- Sound/music settings
+- Daily missions
+- Advanced animations
+- Enemy AI
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome.
+
+Steps:
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to GitHub
+5. Open a Pull Request
+
+---
+
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+# 👨‍💻 Author
+
+## Manish
+
+- GitHub: https://github.com/manish08k
+
+---
+
+# ⭐ Support
+
+If you like this project:
+- Star the repository
+- Fork the project
+- Share it with others
+
+---
